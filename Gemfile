@@ -57,4 +57,4 @@ group :test do
 end
 
 gem "ruby-readability", "~> 0.7.3", require: "readability"
-gem "pdf-reader", "~> 2.16"
+gem "pdf-reader", "~> 2.17"
